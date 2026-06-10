@@ -1,0 +1,2 @@
+{{- /* Headings get an id plus a hover-revealed anchor link for sharing. */ -}}
+<h{{ .Level }} id="{{ .Anchor | safeURL }}">{{ .Text }}{{ if and (ge .Level 2) (le .Level 4) }}<a class="heading-anchor" href="#{{ .Anchor | safeURL }}" aria-label="Link to this section">#</a>{{ end }}</h{{ .Level }}>

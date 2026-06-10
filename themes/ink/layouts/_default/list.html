@@ -1,0 +1,37 @@
+{{ define "main" }}
+  <div class="list-page">
+    {{- if .IsHome }}
+      {{- with .Site.Params.description }}<p class="tagline">{{ . }}</p>{{ end }}
+    {{- else }}
+      <header class="list-header">
+        <h1 class="list-title">{{ .Title }}</h1>
+        {{- with .Content }}<div class="prose">{{ . }}</div>{{ end }}
+      </header>
+    {{- end }}
+
+    {{- $pages := .RegularPages -}}
+    {{- if .IsHome }}{{ $pages = where .Site.RegularPages "Type" "posts" }}{{ end -}}
+
+    {{- if $pages }}
+    <ul class="post-list">
+      {{- range $pages.GroupByDate "2006" }}
+      <li class="year-group">
+        <h2 class="year-label">{{ .Key }}</h2>
+        <ul>
+          {{- range .Pages }}
+          <li class="post-item">
+            <a class="post-link" href="{{ .RelPermalink }}">
+              <span class="post-title">{{ .Title }}</span>
+              <time class="post-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2" }}</time>
+            </a>
+          </li>
+          {{- end }}
+        </ul>
+      </li>
+      {{- end }}
+    </ul>
+    {{- else }}
+    <p class="empty">Nothing here yet. Soon.</p>
+    {{- end }}
+  </div>
+{{ end }}

@@ -1,0 +1,52 @@
+baseURL = 'https://blog.jalil.lat/'
+languageCode = 'en-us'
+title = 'Jalil'
+theme = 'ink'
+
+# Pagination for the post list
+[pagination]
+  pagerSize = 12
+
+# Generate a clean RSS feed for posts only
+[outputs]
+  home = ['html', 'rss']
+  section = ['html', 'rss']
+
+[params]
+  # Shown in the header and used as the site's voice.
+  author = 'Abdeldjalil Latrach'
+  description = 'Notes, essays, and things I am thinking about.'
+  # Link back to the main personal website.
+  mainSite = 'https://jalil.lat'
+  mainSiteLabel = 'jalil.lat'
+  # Default color scheme before the user toggles: 'auto', 'light', or 'dark'.
+  defaultTheme = 'auto'
+  dateFormat = 'January 2, 2006'
+
+[markup]
+  [markup.highlight]
+    noClasses = false      # emit CSS classes so we can theme light/dark
+    lineNos = false
+    tabWidth = 2
+  [markup.goldmark.renderer]
+    unsafe = true          # allow raw HTML in posts when needed
+  [markup.goldmark.parser]
+    # Standalone images aren't wrapped in <p>, so the image render hook
+    # can emit a proper <figure> with the title as its caption.
+    wrapStandAloneImageWithinParagraph = false
+  # TeX math: protect delimiters from Markdown, then render server-side via transform.ToMath.
+  [markup.goldmark.extensions.passthrough]
+    enable = true
+    [markup.goldmark.extensions.passthrough.delimiters]
+      block  = [['\[', '\]'], ['$$', '$$']]
+      inline = [['\(', '\)']]
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 3
+
+[taxonomies]
+  tag = 'tags'
+
+# Friendly default permalinks: /posts/my-post/
+[permalinks]
+  posts = '/:slug/'

@@ -1,0 +1,13 @@
+{{- /*
+  Standalone images become figures; a Markdown title renders as the caption:
+  ![alt](src "This becomes the figcaption")
+  Requires wrapStandAloneImageWithinParagraph = false (set in hugo.toml).
+*/ -}}
+{{- if .IsBlock -}}
+<figure>
+  <img src="{{ .Destination | safeURL }}" alt="{{ .PlainText }}" loading="lazy" decoding="async">
+  {{- with .Title }}<figcaption>{{ . | markdownify }}</figcaption>{{ end }}
+</figure>
+{{- else -}}
+<img src="{{ .Destination | safeURL }}" alt="{{ .PlainText }}" loading="lazy" decoding="async"{{ with .Title }} title="{{ . }}"{{ end }}>
+{{- end -}}

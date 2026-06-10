@@ -1,0 +1,9 @@
+<footer class="site-footer container">
+  <div class="footer-inner">
+    <span>© {{ now.Year }} {{ .Site.Params.author | default .Site.Title }}</span>
+    <span class="footer-links">
+      {{- with .OutputFormats.Get "rss" }}<a href="{{ .RelPermalink }}">RSS</a>{{ end }}
+      {{- with .Site.Params.mainSite }} · <a href="{{ . }}">{{ $.Site.Params.mainSiteLabel | default "jalil.lat" }}</a>{{ end }}
+    </span>
+  </div>
+</footer>

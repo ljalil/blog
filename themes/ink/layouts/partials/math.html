@@ -1,0 +1,26 @@
+{{- if .Params.math }}
+{{- /*
+  Client-side KaTeX. The server-side transform.ToMath path crashes this
+  build's bundled wazero/WASM engine, so we render in the browser instead.
+  Delimiters mirror the Goldmark passthrough config in hugo.toml.
+*/ -}}
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.17.0/dist/katex.min.js" integrity="sha384-AtrdNsnxl/75rvBneBVH7DtOvCxSVahR2zWqle1coBKd8DEmLoviqNeJSx64gNAs" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.17.0/dist/contrib/auto-render.min.js" integrity="sha384-bjyGPfbij8/NDKJhSGZNP/khQVgtHUE5exjm4Ydllo42FwIgYsdLO2lXGmRBf5Mz" crossorigin="anonymous"></script>
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    var target = document.querySelector(".prose");
+    if (target && typeof renderMathInElement === "function") {
+      renderMathInElement(target, {
+        delimiters: [
+          { left: "$$",  right: "$$",  display: true  },
+          { left: "\\[", right: "\\]", display: true  },
+          { left: "\\(", right: "\\)", display: false }
+        ],
+        throwOnError: false,
+        ignoredTags: ["script", "noscript", "style", "textarea", "pre", "code"]
+      });
+      document.documentElement.classList.add("math-ready");
+    }
+  });
+</script>
+{{- end }}

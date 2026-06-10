@@ -1,0 +1,12 @@
+name = "Ink"
+license = "MIT"
+description = "A minimal, elegant serif theme for a writing-focused blog."
+homepage = "https://blog.jalil.lat"
+min_version = "0.146.0"
+
+[author]
+  name = "Abdeldjalil Latrach"
+  homepage = "https://jalil.lat"
+
+tags = ["minimal", "serif", "blog", "dark mode", "responsive"]
+features = ["dark mode", "syntax highlighting", "rss"]

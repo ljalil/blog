@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Meta on Jalil</title>
+    <link>http://localhost:1313/tags/meta/</link>
+    <description>Recent content in Meta on Jalil</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Tue, 09 Jun 2026 09:00:00 +0100</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/meta/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>A Quiet Place to Write</title>
+      <link>http://localhost:1313/a-quiet-place-to-write/</link>
+      <pubDate>Tue, 09 Jun 2026 09:00:00 +0100</pubDate>
+      <guid>http://localhost:1313/a-quiet-place-to-write/</guid>
+      <description>&lt;p&gt;This is where I’ll keep the longer thoughts — the ones that don’t fit in a&#xA;sentence. No profile, no projects, no noise. Just writing.&lt;/p&gt;&#xA;&lt;p&gt;If you’re looking for who I am and what I build, that lives over at&#xA;&lt;a href=&#34;https://jalil.lat&#34;&gt;jalil.lat&lt;/a&gt;. This is the quieter room next door.&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;The palest ink is better than the best memory.&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;p&gt;Expect notes on engineering, the occasional essay, and whatever else is worth&#xA;slowing down for.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

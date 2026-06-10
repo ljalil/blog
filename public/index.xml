@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Jalil</title>
+    <link>http://localhost:1313/</link>
+    <description>Recent content on Jalil</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 10 Jun 2026 11:30:00 +0100</lastBuildDate>
+    <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Notes on Reading and Type</title>
+      <link>http://localhost:1313/notes-on-reading-and-type/</link>
+      <pubDate>Wed, 10 Jun 2026 11:30:00 +0100</pubDate>
+      <guid>http://localhost:1313/notes-on-reading-and-type/</guid>
+      <description>&lt;p&gt;Good typography is invisible. You don’t notice it — you just keep reading. That&#xA;is the whole goal of this little theme: get out of the way of the words.&lt;/p&gt;&#xA;&lt;h2 id=&#34;measure-matters&#34;&gt;Measure matters&lt;a class=&#34;heading-anchor&#34; href=&#34;#measure-matters&#34; aria-label=&#34;Link to this section&#34;&gt;#&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;p&gt;The single biggest lever for readability is the &lt;strong&gt;measure&lt;/strong&gt; — the width of a&#xA;line of text. Too wide and your eye loses the start of the next line; too narrow&#xA;and the rhythm breaks. Somewhere around 60–75 characters is the sweet spot.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A Quiet Place to Write</title>
+      <link>http://localhost:1313/a-quiet-place-to-write/</link>
+      <pubDate>Tue, 09 Jun 2026 09:00:00 +0100</pubDate>
+      <guid>http://localhost:1313/a-quiet-place-to-write/</guid>
+      <description>&lt;p&gt;This is where I’ll keep the longer thoughts — the ones that don’t fit in a&#xA;sentence. No profile, no projects, no noise. Just writing.&lt;/p&gt;&#xA;&lt;p&gt;If you’re looking for who I am and what I build, that lives over at&#xA;&lt;a href=&#34;https://jalil.lat&#34;&gt;jalil.lat&lt;/a&gt;. This is the quieter room next door.&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;The palest ink is better than the best memory.&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;p&gt;Expect notes on engineering, the occasional essay, and whatever else is worth&#xA;slowing down for.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
